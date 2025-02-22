@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_forward" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>  
+    <link rel="stylesheet" href="../styles/home.css">
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  </head>
+  
+     <header>
+      <nav aria-labelledby="primary-navigation">
+        <ul class="sidebar">
+          <li onclick=hideSidebar()><a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#project">Projects</a></li>
+          <li><a href="#work">Team up</a></li>
+          <li><a href="index.html">Home Page</a></li>
+        </ul>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li class="hideOnmobile"><a href="#about">About Me</a></li>
+          <li class="hideOnmobile"><a href="#skills">Skills</a></li>
+          <li class="hideOnmobile"><a href="#project">Projects</a></li>
+          <li class="hideOnmobile"><a href="#home">Contact</a></li>
+          <li class="hideOnmobile"><a href="index.html">Home Page</a></li>
+          <li onclick=showSidebar()><a><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000" fill:hover="white"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+      </nav>
+    </header> 
+    <main>
+        <section id="home" class="section1">
+          <div class="file">
+             <img src="imgs/lap1.jpg" alt="A laptop">
+          </div>
+          <div class="sec">
+            <p class="im">I'm</p>
+            <p class="joa">JOANNA BASSEY</p>
+            <p class="front" id="typed-text">Frontend Developer
+              <span class="typed-cursor">|</span>
+            </p>
+          </div>
+        </section>
+
+        <section id="about" class="section2" >
+          <h1>ABOUT ME</h1>
+          <div class="sub-child2">
+            <div class="img2-wrap">
+              <img src="imgs/lap2ii.jpg">
+            </div>
+            <!-- data-aos-anchor-placement="top-bottom"
+            data-aos="fade-up"
+            data-aos-duration="1000 -->
+            <div class="web">
+              <p class="dev">Web Developer</p>
+              <p class="text">
+                Tempor eos dolore amet tempor dolor tempor. Dolore ea magna sit
+                amet dolor eirmod. Eos ipsum est tempor dolor. Clita lorem kasd
+                sed ea lorem diam ea lorem eirmod duo sit ipsum. Amet dolor stet
+                lorem diam dolor justo et dolor dolor dolor.
+              </p>
+              <div class="flex">
+                <div class="row">
+                  <p>Name:<span>Joanna Bassey</span></p>
+                  <p>Degree:<span>none</span></p>
+                  <p>Phone:<span>08065114154</span></p>
+                  <p>
+                    Address:<span>123 Street, lagos, Nigeria</span>
+                  </p>
+                </div>
+                <div class="row">
+                  <p>Birthday:<span>6 May 2004</span></p>
+                  <p >Experience:<span>2 Months</span></p>
+                  <p >
+                    Email:<span>basseyjoanna35@gmail.com</span>
+                  </p>
+                  <p >Freelance:<span>Available</span></p>
+                </div>
+              </div>
+              <div class="button1">
+                <button>Hire Me</button>
+                <button>Learn More</button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="skills" class="section3">
+          <h1>SKILLS</h1>
+          <div class="sub-child3">
+            <div class="wrap-circles">
+              <div class="circle per-25">
+                <div class="inner"><span class="pan">JAVA SCRIPT </span> 30%</div>
+              </div>
+              <div class="circle per-75">
+                <div class="inner"><span class="pan">CSS </span> 95%</div>
+              </div>
+              <div class="circle per-95">
+                <div class="inner"><span class="pan">HTML </span> 95%</div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="project" class="section4 swiper">
+          <h1>Projects</h1>
+           <div class="card-wrapper">
+            <div class="card-list swiper-wrapper">
+              <div class="card-item swiper-slide">
+                <a href="" class="card-link">
+                  <img src="imgs/logo.svg" alt="" class="card-image">
+                  <p class="card-title">Fylo</p>
+                  <button class="card-button">Visit</button>
+                </a>
+              </div>
+              <div class="card-item swiper-slide">
+                <a href="" class="card-link">
+                  <img src="imgs/wppusher-logo copy.png" alt="" class="card-image1">
+                  <p class="card-title">WP pusher</p>
+                  <button class="card-button">Visit</button>
+                </a>
+              </div >
+              <div class="card-item swiper-slide">
+                <a href="" class="card-link">
+                  <img src="imgs/Logo.png" alt="" class="card-image2">
+                  <p class="card-title">Web Dev</p>
+                  <button class="card-button">Visit</button>
+                </a>
+              </div >
+              <div class="card-item swiper-slide">
+                <a href="" class="card-link">
+                  <img src="imgs/Vector.png" alt="" class="card-image3">
+                  <p class="card-title">Scissors</p>
+                  <button class="card-button">Visit</button>
+                </a>
+              </div >
+              <div class="card-item swiper-slide">
+                <a href="" class="card-link">
+                  <img src="imgs/logo.svg" alt="" class="card-image">
+                  <p class="card-title">Fylo</p>
+                  <button class="card-button">Visit</button>
+                </a>
+              </div >
+              <div class="card-item swiper-slide">
+                <a href="" class="card-link">
+                  <img src="imgs/logo.svg" alt="" class="card-image">
+                  <p class="card-title">Fylo</p>
+                  <button class="card-button">Visit</button>
+                </a>
+              </div >
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+           </div>
+        </section>
+        <section id="service" class="section5">
+          <div class="sub-sec5">
+            <p>My Services</p>
+            <button>Hire Me</button>
+          </div>
+        <div class="service-card"></div>
+            <div class="wrap1">
+              <div class="sub5">
+                  <div class="child-sub5i">
+                    <i class="fa fa-crop-alt fa-2x text-dark"></i>
+                  </div>
+                  <div class="child-sub5">
+                    <h2>Creative Design</h2>
+                    <h4>Start from<span> $199</span></h4>
+                    <p>Stet lorem dolor diam amet vero eos. No stet est diam amet diam ipsum. Clita dolor duo clita sit sed sit dolor eos.</p>
+                  </div>
+              </div>
+              <div class="sub5">
+                <div class="child-sub5i">
+                  <i class="fa fa-code-branch fa-2x text-dark"></i>
+                </div>
+                <div class="child-sub5">
+                  <h2>Graphic Design</h2>
+                  <h4>Start from<span> $199</span></h4>
+                  <p>Stet lorem dolor diam amet vero eos. No stet est diam amet diam ipsum. Clita dolor duo clita sit sed sit dolor eos.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="wrap2">
+              <div class="sub5">
+                <div class="child-sub5i">
+                  <i class="fa fa-code fa-2x text-dark"></i>
+                </div>
+                <div class="child-sub5">
+                  <h2>Web Design</h2>
+                  <h4>Start from<span> $199</span></h4>
+                  <p>Stet lorem dolor diam amet vero eos. No stet est diam amet diam ipsum. Clita dolor duo clita sit sed sit dolor eos.</p>
+                </div>
+              </div>
+              <div class="sub5">
+                <div class="child-sub5i">
+                  <i class="fa fa-laptop-code fa-2x text-dark"></i>
+                </div>
+                <div class="child-sub5">
+                  <h2>UI/UX Design</h2>
+                  <h4>Start from<span> $199</span></h4>
+                  <p>Stet lorem dolor diam amet vero eos. No stet est diam amet diam ipsum. Clita dolor duo clita sit sed sit dolor eos.</p>
+                </div>
+              </div>
+            </div>
+          
+        </div>
+        </section> 
+        <section id="work" class="section6">
+          <div class="sub-sec6">
+            <p>Let's work Together</p>
+            <button>Say Hello</button>
+          </div>
+          <div class="sub6">
+            <div class="sub6i">
+              <p>My office:</p>
+              <h2>123 Street, Lagos, Nigeria</h2>
+              <div class="line"></div>
+              <p>Call Me:</p>
+              <h2>+234 8032 11 6154</h2>
+              <div class="line"></div>
+              <p>Mail Me:</p>
+              <h2>joannabassey19@gmail.com</h2>
+              <div class="line"></div>
+              <p>Follow:</p>
+              <div class="icons">
+                  <p><i class="fa-brands fa-instagram"></i></p>
+                  <p><i class="fa-brands fa-x-twitter"></i></p>
+                  <p><i class="fa-brands fa-linkedin-in"></i></p>
+              </div>
+          </div>
+          <div class="sub6ii">
+            <p>The contact form is currently inactive. Get a functional and working contact form with Ajax & PHP in a few minutes. Just copy and paste the files, add a little code and you're done. <span><a href="https://htmlcodex.com/contact-form/">Download now.</a></span></p>
+            <div class="form-wrap">
+              <div class="column">
+                <div class="input-box">
+                  <input type="text"
+                  required
+                  placeholder="Your Name">
+                </div>
+                <div class="input-box">
+                  <input type="text"
+                  required
+                  placeholder="Your Email">
+                </div>
+              </div>
+              <div class="input-box full">
+                <input type="text"
+                required
+                placeholder="Subject">
+              </div>
+              <div class="input-box full">
+                <label for="">Message:</label>
+                <textarea
+                name="message"
+                id="message"
+                cols="30"
+                rows="10"
+                placeholder="Message"
+                required
+              >
+              </textarea>
+              </div>
+              <button>Send a Message</button>
+            </div>
+          </div>
+          </div>
+        </section>
+    </main>
+         <script src="script.js"></script>
+  </body>
+</html>

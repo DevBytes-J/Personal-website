@@ -1,0 +1,56 @@
+
+* {
+    margin: 0;
+  }
+  .gradient {
+      background-image: linear-gradient(to right bottom, #370505, #670025, #960053, #ba0096, #c312eb);
+    height: 683px;
+    width: 100%;
+  }
+
+  .dev {
+    
+    font-family: "Edu AU VIC WA NT Arrows", cursive;
+    font-weight: bold;
+    font-size: 50px;
+    
+  }
+  .las{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-top: 250px;
+      text-align: center;
+      padding: 230px 50px 0px 50px;
+  }
+  .byt{
+      font-family: "Protest Revolution", sans-serif;
+      font-weight: bold;
+      font-size: 70px;
+  }
+
+  .dis{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 40px;
+  }
+  button {
+      padding: 10px 70px 10px 70px;
+      color: rgb(0, 0, 0);
+      border-width: 1px;
+      background-color: #670025;
+      border-radius: 12px;
+      border-color: black;
+    }
+    button:hover {
+      cursor: pointer;
+      background-color: #960053;
+    }
+ 
+  @media (max-width: 410px) {
+   .dev{
+      font-size: 40px;
+      text-align: center;
+   }
+  }
